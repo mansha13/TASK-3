@@ -1,0 +1,20 @@
+{
+  "name": "task-3-books-api",
+  "version": "1.0.0",
+  "description": "Simple REST API for managing a list of books (in-memory).",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "express",
+    "rest",
+    "books",
+    "crud"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
